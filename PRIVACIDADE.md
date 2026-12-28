@@ -1,0 +1,107 @@
+# Forma
+
+[Português](#política-de-privacidade) · [English](#privacy-policy)
+
+## Política de privacidade
+
+*Atualizada a 28 de dezembro de 2026*
+
+A Forma guarda o teu diário no teu dispositivo e não o envia a ninguém. Não há contas, servidores, publicidade nem ferramentas que sigam o que fazes.
+
+### O que fica guardado
+
+O que tu registas: fotografias, vídeos, peso, medidas, treinos, água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
+
+Fica tudo no armazenamento privado da app, neste telemóvel, onde as outras apps não chegam.
+
+### O que pode sair daqui
+
+Só os ficheiros que tu exportas: a cópia de segurança, os ficheiros para Excel e as fotografias ou vídeos que guardas fora da app.
+
+- A cópia de segurança **não tem palavra-passe**. Guarda-a num sítio só teu.
+- As fotografias saem como entraram e podem trazer **a data e o local** onde foram tiradas.
+- As cópias automáticas do Android na nuvem não incluem a Forma. Se mudares de telemóvel com a transferência direta do Android, os dados podem ir nela.
+
+### Internet
+
+A app só se liga ao GitHub, para ver se há uma versão nova e para a descarregar. O pedido não leva registos teus nem o modelo do telemóvel.
+
+Como em qualquer ligação, o GitHub fica a saber o teu endereço IP e trata-o segundo a política de privacidade dele. Podes desligar a procura automática em Definições → Versão e novidades.
+
+### Autorizações
+
+- **Câmara:** para fotografares dentro da app, sem gravar som.
+- **Impressão digital:** quem a verifica é o Android. A app só recebe a resposta, sim ou não.
+- **Passos:** só se ligares a contagem do telemóvel. A app lê o total de cada dia no Health Connect do Android e não escreve lá nada. Essa contagem é do Android e fica lá, mesmo que apagues a Forma.
+- **Notificações:** só são pedidas se ligares um lembrete.
+- **Instalar apps:** para instalar uma versão nova da Forma, depois de a aceitares.
+- **Arrancar com o telemóvel:** para voltar a marcar os lembretes quando o reinicias.
+- **Vibrar:** ao tirar uma fotografia e em pequenos sinais da app.
+- **Armazenamento:** só no Android 10 ou anterior, para guardar os ficheiros que exportas.
+
+### Widget e lembretes
+
+Quem vir o ecrã do teu telemóvel vê o que está no widget: a chama, os treinos da semana e a mascote. O widget e os lembretes nunca mostram peso, medidas nem fotografias.
+
+### Ver, corrigir e apagar
+
+Podes ver, corrigir e exportar tudo na própria app. Em Definições → Apagar todos os dados, apagas tudo de uma vez, sem volta atrás.
+
+Desinstalar a app também apaga os dados. Os ficheiros que exportaste ficam onde os guardaste.
+
+### Se isto mudar
+
+Se uma versão nova tratar os teus dados de outra forma, esta página muda com ela, e a data em cima também.
+
+---
+
+## Privacy policy
+
+*Updated 28 December 2026*
+
+Forma keeps your diary on your device and never sends it to anyone. There are no accounts, servers, ads or tools that track what you do.
+
+### What is stored
+
+What you log: photos, videos, weight, measurements, workouts, water, steps, goals and notes. Your choices are stored too, such as language, units and the mascot's name.
+
+It all stays in the app's private storage on this phone, where other apps can't reach it.
+
+### What can leave this device
+
+Only the files you export: the backup, the Excel files, and any photos or videos you save outside the app.
+
+- The backup **has no password**. Keep it somewhere only you can reach.
+- Photos leave exactly as they came in and may carry **the date and place** they were taken.
+- Android's automatic cloud backups don't include Forma. If you switch phones using Android's direct transfer, your data may go with it.
+
+### Internet
+
+The app only connects to GitHub, to check for a new version and download it. The request carries none of your entries, nor your phone model.
+
+As with any connection, GitHub sees your IP address and handles it under its own privacy policy. You can turn off the automatic check in Settings → Version and what's new.
+
+### Permissions
+
+- **Camera:** to take photos inside the app, without recording sound.
+- **Fingerprint:** Android checks it. The app only gets the answer, yes or no.
+- **Steps:** only if you turn on the phone's step count. The app reads each day's total from Android's Health Connect and never writes anything there. That count belongs to Android and stays there even if you delete Forma.
+- **Notifications:** only requested if you turn on a reminder.
+- **Install apps:** to install a new version of Forma, once you accept it.
+- **Run at startup:** to set your reminders again after the phone restarts.
+- **Vibrate:** when taking a photo and for small cues in the app.
+- **Storage:** only on Android 10 or earlier, to save the files you export.
+
+### Widget and reminders
+
+Anyone who sees your phone's screen sees what is on the widget: the flame, this week's workouts and the mascot. The widget and reminders never show weight, measurements or photos.
+
+### See, correct and delete
+
+You can see, correct and export everything in the app itself. Settings → Delete all data removes everything at once, with no way back.
+
+Uninstalling the app also deletes your data. Files you exported stay where you saved them.
+
+### If this changes
+
+If a new version handles your data differently, this page changes with it, and so does the date at the top.
