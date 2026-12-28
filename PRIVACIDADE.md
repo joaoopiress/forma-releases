@@ -1,4 +1,4 @@
-# Forma
+# Bicepup
 
 [Português](#política-de-privacidade) · [English](#privacy-policy)
 
@@ -6,7 +6,7 @@
 
 *Atualizada a 28 de dezembro de 2026*
 
-A Forma guarda o teu diário no teu dispositivo e não o envia a ninguém. Não há contas, servidores, publicidade nem ferramentas que sigam o que fazes.
+A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Não há contas, servidores, publicidade nem ferramentas que sigam o que fazes.
 
 ### O que fica guardado
 
@@ -20,7 +20,7 @@ Só os ficheiros que tu exportas: a cópia de segurança, os ficheiros para Exce
 
 - A cópia de segurança **não tem palavra-passe**. Guarda-a num sítio só teu.
 - As fotografias saem como entraram e podem trazer **a data e o local** onde foram tiradas.
-- As cópias automáticas do Android na nuvem não incluem a Forma. Se mudares de telemóvel com a transferência direta do Android, os dados podem ir nela.
+- As cópias automáticas do Android na nuvem não incluem a Bicepup. Se mudares de telemóvel com a transferência direta do Android, os dados podem ir nela.
 
 ### Internet
 
@@ -32,9 +32,9 @@ Como em qualquer ligação, o GitHub fica a saber o teu endereço IP e trata-o s
 
 - **Câmara:** para fotografares dentro da app, sem gravar som.
 - **Impressão digital:** quem a verifica é o Android. A app só recebe a resposta, sim ou não.
-- **Passos:** só se ligares a contagem do telemóvel. A app lê o total de cada dia no Health Connect do Android e não escreve lá nada. Essa contagem é do Android e fica lá, mesmo que apagues a Forma.
+- **Passos:** só se ligares a contagem do telemóvel. A app lê o total de cada dia no Health Connect do Android e não escreve lá nada. Essa contagem é do Android e fica lá, mesmo que apagues a Bicepup.
 - **Notificações:** só são pedidas se ligares um lembrete.
-- **Instalar apps:** para instalar uma versão nova da Forma, depois de a aceitares.
+- **Instalar apps:** para instalar uma versão nova da Bicepup, depois de a aceitares.
 - **Arrancar com o telemóvel:** para voltar a marcar os lembretes quando o reinicias.
 - **Vibrar:** ao tirar uma fotografia e em pequenos sinais da app.
 - **Armazenamento:** só no Android 10 ou anterior, para guardar os ficheiros que exportas.
@@ -59,7 +59,7 @@ Se uma versão nova tratar os teus dados de outra forma, esta página muda com e
 
 *Updated 28 December 2026*
 
-Forma keeps your diary on your device and never sends it to anyone. There are no accounts, servers, ads or tools that track what you do.
+Bicepup keeps your diary on your device and never sends it to anyone. There are no accounts, servers, ads or tools that track what you do.
 
 ### What is stored
 
@@ -73,7 +73,7 @@ Only the files you export: the backup, the Excel files, and any photos or videos
 
 - The backup **has no password**. Keep it somewhere only you can reach.
 - Photos leave exactly as they came in and may carry **the date and place** they were taken.
-- Android's automatic cloud backups don't include Forma. If you switch phones using Android's direct transfer, your data may go with it.
+- Android's automatic cloud backups don't include Bicepup. If you switch phones using Android's direct transfer, your data may go with it.
 
 ### Internet
 
@@ -85,9 +85,9 @@ As with any connection, GitHub sees your IP address and handles it under its own
 
 - **Camera:** to take photos inside the app, without recording sound.
 - **Fingerprint:** Android checks it. The app only gets the answer, yes or no.
-- **Steps:** only if you turn on the phone's step count. The app reads each day's total from Android's Health Connect and never writes anything there. That count belongs to Android and stays there even if you delete Forma.
+- **Steps:** only if you turn on the phone's step count. The app reads each day's total from Android's Health Connect and never writes anything there. That count belongs to Android and stays there even if you delete Bicepup.
 - **Notifications:** only requested if you turn on a reminder.
-- **Install apps:** to install a new version of Forma, once you accept it.
+- **Install apps:** to install a new version of Bicepup, once you accept it.
 - **Run at startup:** to set your reminders again after the phone restarts.
 - **Vibrate:** when taking a photo and for small cues in the app.
 - **Storage:** only on Android 10 or earlier, to save the files you export.
