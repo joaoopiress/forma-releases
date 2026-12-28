@@ -10,7 +10,7 @@ A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Nã
 
 ### O que fica guardado
 
-O que tu registas: fotografias, vídeos, peso, medidas, treinos, água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
+O que tu registas: fotografias, vídeos, peso, medidas, treinos, pausas (férias ou doença), água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
 
 Fica tudo no armazenamento privado da app, neste telemóvel, onde as outras apps não chegam.
 
@@ -33,15 +33,16 @@ Como em qualquer ligação, o GitHub fica a saber o teu endereço IP e trata-o s
 - **Câmara:** para fotografares dentro da app, sem gravar som.
 - **Impressão digital:** quem a verifica é o Android. A app só recebe a resposta, sim ou não.
 - **Passos:** só se ligares a contagem do telemóvel. A app lê o total de cada dia no Health Connect do Android e não escreve lá nada. Essa contagem é do Android e fica lá, mesmo que apagues a Bicepup.
-- **Notificações:** só são pedidas se ligares um lembrete.
+- **Atividade física:** só se ligares a notificação dos passos. A app conta-os com o sensor do telemóvel, mesmo fechada, e guarda aqui o total de cada dia.
+- **Notificações:** só são pedidas se ligares um lembrete ou a notificação dos passos.
 - **Instalar apps:** para instalar uma versão nova da Bicepup, depois de a aceitares.
-- **Arrancar com o telemóvel:** para voltar a marcar os lembretes quando o reinicias.
+- **Arrancar com o telemóvel:** para voltar a marcar os lembretes e a contar os passos quando o reinicias.
 - **Vibrar:** ao tirar uma fotografia e em pequenos sinais da app.
 - **Armazenamento:** só no Android 10 ou anterior, para guardar os ficheiros que exportas.
 
-### Widget e lembretes
+### Widgets, notificação e lembretes
 
-Quem vir o ecrã do teu telemóvel vê o que está no widget: a chama, os treinos da semana e a mascote. O widget e os lembretes nunca mostram peso, medidas nem fotografias.
+Quem vir o ecrã do teu telemóvel vê o que lá puseres: a chama, os treinos da semana, os passos, a água e a mascote, que também mostra se estás de férias ou doente. Os widgets, a notificação e os lembretes nunca mostram peso, medidas nem fotografias.
 
 ### Ver, corrigir e apagar
 
@@ -63,7 +64,7 @@ Bicepup keeps your diary on your device and never sends it to anyone. There are 
 
 ### What is stored
 
-What you log: photos, videos, weight, measurements, workouts, water, steps, goals and notes. Your choices are stored too, such as language, units and the mascot's name.
+What you log: photos, videos, weight, measurements, workouts, breaks (holiday or illness), water, steps, goals and notes. Your choices are kept too, such as the language, the units and the mascot's name.
 
 It all stays in the app's private storage on this phone, where other apps can't reach it.
 
@@ -86,15 +87,16 @@ As with any connection, GitHub sees your IP address and handles it under its own
 - **Camera:** to take photos inside the app, without recording sound.
 - **Fingerprint:** Android checks it. The app only gets the answer, yes or no.
 - **Steps:** only if you turn on the phone's step count. The app reads each day's total from Android's Health Connect and never writes anything there. That count belongs to Android and stays there even if you delete Bicepup.
-- **Notifications:** only requested if you turn on a reminder.
+- **Physical activity:** only if you turn on the step notification. The app counts them with your phone's sensor, even when closed, and keeps each day's total here.
+- **Notifications:** only asked for if you turn on a reminder or the step notification.
 - **Install apps:** to install a new version of Bicepup, once you accept it.
-- **Run at startup:** to set your reminders again after the phone restarts.
+- **Start with the phone:** to set your reminders and count your steps again after a restart.
 - **Vibrate:** when taking a photo and for small cues in the app.
 - **Storage:** only on Android 10 or earlier, to save the files you export.
 
-### Widget and reminders
+### Widgets, notification and reminders
 
-Anyone who sees your phone's screen sees what is on the widget: the flame, this week's workouts and the mascot. The widget and reminders never show weight, measurements or photos.
+Anyone who sees your phone's screen sees what you put there: the flame, the week's workouts, steps, water and the mascot, which also shows if you're on holiday or ill. The widgets, the notification and the reminders never show weight, measurements or photos.
 
 ### See, correct and delete
 
