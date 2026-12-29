@@ -4,7 +4,7 @@
 
 ## Política de privacidade
 
-*Atualizada a 28 de dezembro de 2026*
+*Atualizada a 29 de dezembro de 2026*
 
 A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Não há contas, servidores, publicidade nem ferramentas que sigam o que fazes.
 
@@ -13,6 +13,8 @@ A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Nã
 O que tu registas: fotografias, vídeos, peso, medidas, treinos, pausas (férias ou doença), água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
 
 Fica tudo no armazenamento privado da app, neste telemóvel, onde as outras apps não chegam.
+
+Há uma exceção: o que gravas em “Gravar vídeo” ou tiras com a “Câmara do sistema” é feito pela câmara do telemóvel, que pode ficar com uma cópia na galeria. Se não a quiseres, apaga-a lá.
 
 ### O que pode sair daqui
 
@@ -32,7 +34,7 @@ Como em qualquer ligação, o GitHub fica a saber o teu endereço IP e trata-o s
 
 - **Câmara:** para fotografares dentro da app, sem gravar som.
 - **Impressão digital:** quem a verifica é o Android. A app só recebe a resposta, sim ou não.
-- **Passos:** só se ligares a contagem do telemóvel. A app lê o total de cada dia no Health Connect do Android e não escreve lá nada. Essa contagem é do Android e fica lá, mesmo que apagues a Bicepup.
+- **Passos:** só se ligares a contagem do telemóvel. A app lê o total de cada dia, até 30 dias para trás, no Health Connect do Android e não escreve lá nada. Essa contagem é do Android e fica lá, mesmo que apagues a Bicepup.
 - **Atividade física:** só se ligares a notificação dos passos. A app conta-os com o sensor do telemóvel, mesmo fechada, e guarda aqui o total de cada dia.
 - **Notificações:** só são pedidas se ligares um lembrete ou a notificação dos passos.
 - **Instalar apps:** para instalar uma versão nova da Bicepup, depois de a aceitares.
@@ -58,7 +60,7 @@ Se uma versão nova tratar os teus dados de outra forma, esta página muda com e
 
 ## Privacy policy
 
-*Updated 28 December 2026*
+*Updated 29 December 2026*
 
 Bicepup keeps your diary on your device and never sends it to anyone. There are no accounts, servers, ads or tools that track what you do.
 
@@ -67,6 +69,8 @@ Bicepup keeps your diary on your device and never sends it to anyone. There are 
 What you log: photos, videos, weight, measurements, workouts, breaks (holiday or illness), water, steps, goals and notes. Your choices are kept too, such as the language, the units and the mascot's name.
 
 It all stays in the app's private storage on this phone, where other apps can't reach it.
+
+There is one exception: what you record with “Record video” or take with “System camera” is made by your phone's own camera, which may keep a copy in the gallery. If you don't want it, delete it there.
 
 ### What can leave this device
 
@@ -86,7 +90,7 @@ As with any connection, GitHub sees your IP address and handles it under its own
 
 - **Camera:** to take photos inside the app, without recording sound.
 - **Fingerprint:** Android checks it. The app only gets the answer, yes or no.
-- **Steps:** only if you turn on the phone's step count. The app reads each day's total from Android's Health Connect and never writes anything there. That count belongs to Android and stays there even if you delete Bicepup.
+- **Steps:** only if you turn on the phone's step count. The app reads each day's total, up to 30 days back, from Android's Health Connect and never writes anything there. That count belongs to Android and stays there even if you delete Bicepup.
 - **Physical activity:** only if you turn on the step notification. The app counts them with your phone's sensor, even when closed, and keeps each day's total here.
 - **Notifications:** only asked for if you turn on a reminder or the step notification.
 - **Install apps:** to install a new version of Bicepup, once you accept it.
