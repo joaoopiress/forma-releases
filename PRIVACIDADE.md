@@ -18,9 +18,10 @@ Há uma exceção: o que gravas em “Gravar vídeo” ou tiras com a “Câmara
 
 ### O que pode sair daqui
 
-Só os ficheiros que tu exportas: a cópia de segurança, os ficheiros para Excel e as fotografias ou vídeos que guardas fora da app.
+Só o que tu mandas guardar fora da app: a cópia de segurança, os ficheiros para Excel e as fotografias ou vídeos que escolheres.
 
 - A cópia de segurança **não tem palavra-passe**. Guarda-a num sítio só teu.
+- **Cópia automática:** só se a ligares. A app guarda uma cópia de tudo, sem palavra-passe, na pasta que escolheres, onde ficam as 3 mais recentes. Se essa pasta for de outra app, como uma de nuvem, é essa app que decide o que lhe faz.
 - As fotografias saem como entraram e podem trazer **a data e o local** onde foram tiradas.
 - As cópias automáticas do Android na nuvem não incluem a Bicepup. Se mudares de telemóvel com a transferência direta do Android, os dados podem ir nela.
 
@@ -50,7 +51,7 @@ Quem vir o ecrã do teu telemóvel vê o que lá puseres: a chama, os treinos da
 
 Podes ver, corrigir e exportar tudo na própria app. Em Definições → Apagar todos os dados, apagas tudo de uma vez, sem volta atrás.
 
-Desinstalar a app também apaga os dados. Os ficheiros que exportaste ficam onde os guardaste.
+Desinstalar a app também apaga os dados. Os ficheiros que exportaste e as cópias automáticas ficam onde estão.
 
 ### Se isto mudar
 
@@ -74,9 +75,10 @@ There is one exception: what you record with “Record video” or take with “
 
 ### What can leave this device
 
-Only the files you export: the backup, the Excel files, and any photos or videos you save outside the app.
+Only what you choose to save outside the app: the backup, the files for Excel and the photos or videos you pick.
 
 - The backup **has no password**. Keep it somewhere only you can reach.
+- **Automatic backup:** only if you turn it on. The app saves a copy of everything, without a password, in the folder you choose and keeps the 3 most recent there. If that folder belongs to another app, such as a cloud one, that app decides what happens to it.
 - Photos leave exactly as they came in and may carry **the date and place** they were taken.
 - Android's automatic cloud backups don't include Bicepup. If you switch phones using Android's direct transfer, your data may go with it.
 
@@ -106,7 +108,7 @@ Anyone who sees your phone's screen sees what you put there: the flame, the week
 
 You can see, correct and export everything in the app itself. Settings → Delete all data removes everything at once, with no way back.
 
-Uninstalling the app also deletes your data. Files you exported stay where you saved them.
+Uninstalling the app also deletes your data. Files you exported and automatic backups stay where they are.
 
 ### If this changes
 
