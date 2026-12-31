@@ -4,13 +4,13 @@
 
 ## Política de privacidade
 
-*Atualizada a 29 de dezembro de 2026*
+*Atualizada a 31 de dezembro de 2026*
 
 A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Não há contas, servidores, publicidade nem ferramentas que sigam o que fazes.
 
 ### O que fica guardado
 
-O que tu registas: fotografias, vídeos, peso, medidas, treinos, pausas (férias ou doença), água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
+O que tu registas: fotografias, vídeos, peso, medidas, treinos, plano semanal, pausas (férias ou doença), água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
 
 Fica tudo no armazenamento privado da app, neste telemóvel, onde as outras apps não chegam.
 
@@ -44,7 +44,7 @@ Como em qualquer ligação, o GitHub fica a saber o teu endereço IP e trata-o s
 
 ### Widgets, notificação e lembretes
 
-Quem vir o ecrã do teu telemóvel vê o que lá puseres: a chama, os treinos da semana, os passos, a água e a mascote, que também mostra se estás de férias ou doente. Os widgets, a notificação e os lembretes nunca mostram peso, medidas nem fotografias.
+Quem vir o ecrã do teu telemóvel vê o que lá puseres: a chama, os treinos da semana, o treino que o teu plano tem para hoje, os passos, a água e a mascote, que também mostra se estás de férias ou doente. Os widgets, a notificação e os lembretes nunca mostram peso, medidas nem fotografias.
 
 ### Ver, corrigir e apagar
 
@@ -60,13 +60,13 @@ Se uma versão nova tratar os teus dados de outra forma, esta página muda com e
 
 ## Privacy policy
 
-*Updated 29 December 2026*
+*Updated 31 December 2026*
 
 Bicepup keeps your diary on your device and never sends it to anyone. There are no accounts, servers, ads or tools that track what you do.
 
 ### What is stored
 
-What you log: photos, videos, weight, measurements, workouts, breaks (holiday or illness), water, steps, goals and notes. Your choices are kept too, such as the language, the units and the mascot's name.
+What you log: photos, videos, weight, measurements, workouts, weekly plan, breaks (holiday or illness), water, steps, goals and notes. Your choices are kept too, such as the language, the units and the mascot's name.
 
 It all stays in the app's private storage on this phone, where other apps can't reach it.
 
@@ -100,7 +100,7 @@ As with any connection, GitHub sees your IP address and handles it under its own
 
 ### Widgets, notification and reminders
 
-Anyone who sees your phone's screen sees what you put there: the flame, the week's workouts, steps, water and the mascot, which also shows if you're on holiday or ill. The widgets, the notification and the reminders never show weight, measurements or photos.
+Anyone who sees your phone's screen sees what you put there: the flame, the week's workouts, today's workout from your plan, steps, water and the mascot, which also shows if you're on holiday or ill. The widgets, the notification and the reminders never show weight, measurements or photos.
 
 ### See, correct and delete
 
