@@ -4,7 +4,7 @@
 
 ## Política de privacidade
 
-*Atualizada a 31 de dezembro de 2026*
+*Atualizada a 1 de janeiro de 2027*
 
 A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Não há contas, servidores, publicidade nem ferramentas que sigam o que fazes.
 
@@ -21,7 +21,7 @@ Há uma exceção: o que gravas em “Gravar vídeo” ou tiras com a “Câmara
 Só o que tu mandas guardar fora da app: a cópia de segurança, os ficheiros para Excel e as fotografias ou vídeos que escolheres.
 
 - A cópia de segurança **não tem palavra-passe**. Guarda-a num sítio só teu.
-- **Cópia automática:** só se a ligares. A app guarda uma cópia de tudo, sem palavra-passe, na pasta que escolheres, onde ficam as 3 mais recentes. Se essa pasta for de outra app, como uma de nuvem, é essa app que decide o que lhe faz.
+- **Cópia automática:** só se a ligares. A app guarda uma cópia de tudo, sem palavra-passe, na pasta que escolheres, onde ficam as 3 mais recentes. Se mudares de pasta ou a desligares, a app pergunta-te se apaga as que lá ficam. Se essa pasta for de outra app, como uma de nuvem, é essa app que decide o que lhe faz.
 - As fotografias saem como entraram e podem trazer **a data e o local** onde foram tiradas.
 - As cópias automáticas do Android na nuvem não incluem a Bicepup. Se mudares de telemóvel com a transferência direta do Android, os dados podem ir nela.
 
@@ -61,7 +61,7 @@ Se uma versão nova tratar os teus dados de outra forma, esta página muda com e
 
 ## Privacy policy
 
-*Updated 31 December 2026*
+*Updated 1 January 2027*
 
 Bicepup keeps your diary on your device and never sends it to anyone. There are no accounts, servers, ads or tools that track what you do.
 
@@ -78,7 +78,7 @@ There is one exception: what you record with “Record video” or take with “
 Only what you choose to save outside the app: the backup, the files for Excel and the photos or videos you pick.
 
 - The backup **has no password**. Keep it somewhere only you can reach.
-- **Automatic backup:** only if you turn it on. The app saves a copy of everything, without a password, in the folder you choose and keeps the 3 most recent there. If that folder belongs to another app, such as a cloud one, that app decides what happens to it.
+- **Automatic backup:** only if you turn it on. The app saves a copy of everything, without a password, in the folder you choose and keeps the 3 most recent there. If you change folders or turn it off, the app asks whether to delete the ones left there. If that folder belongs to another app, such as a cloud one, that app decides what happens to it.
 - Photos leave exactly as they came in and may carry **the date and place** they were taken.
 - Android's automatic cloud backups don't include Bicepup. If you switch phones using Android's direct transfer, your data may go with it.
 
