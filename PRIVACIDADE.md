@@ -10,7 +10,7 @@ A Bicepup guarda o teu diário no teu dispositivo e não o envia a ninguém. Nã
 
 ### O que fica guardado
 
-O que tu registas: fotos, vídeos, peso, medidas, treinos, plano semanal, pausas (férias ou doença), água, passos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
+O que tu registas: fotos, vídeos, peso, medidas, treinos, plano semanal, pausas (férias ou doença), água, passos, hábitos, metas e notas. Ficam também as tuas escolhas, como a língua, as unidades e o nome da mascote.
 
 Fica tudo no armazenamento privado da app, neste telemóvel, onde as outras apps não chegam.
 
@@ -67,7 +67,7 @@ Bicepup keeps your diary on your device and never sends it to anyone. There are 
 
 ### What is stored
 
-What you log: photos, videos, weight, measurements, workouts, weekly plan, breaks (holiday or illness), water, steps, goals and notes. Your choices are kept too, such as the language, the units and the mascot's name.
+What you log: photos, videos, weight, measurements, workouts, weekly plan, breaks (holiday or illness), water, steps, habits, goals and notes. Your choices are kept too, such as the language, the units and the mascot's name.
 
 It all stays in the app's private storage on this phone, where other apps can't reach it.
 
